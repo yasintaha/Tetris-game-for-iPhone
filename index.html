@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#070914">
+  <meta name="description" content="Neon Blocks — a classic Tetris-style arcade game.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <title>Neon Blocks</title>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">▦</span><div><h1>NEON<span>BLOCKS</span></h1><p>CLASSIC ARCADE</p></div></div>
+      <button id="soundBtn" class="icon-btn" aria-label="Toggle sound">♫ <small>SOUND</small></button>
+    </header>
+
+    <section class="stats">
+      <div class="stat"><span>SCORE</span><strong id="score">000000</strong></div>
+      <div class="stat"><span>BEST</span><strong id="best">000000</strong></div>
+      <div class="stat"><span>LEVEL</span><strong id="level">01</strong></div>
+      <div class="stat"><span>LINES</span><strong id="lines">00</strong></div>
+    </section>
+
+    <section class="game-layout">
+      <div class="board-wrap">
+        <div class="board-label"><span>PLAYFIELD</span><span class="live-dot">● LIVE</span></div>
+        <canvas id="board" width="300" height="600" aria-label="Tetris game board"></canvas>
+        <div id="overlay" class="overlay">
+          <div class="overlay-card"><div class="overlay-icon">▦</div><h2>READY?</h2><p>Stack the neon blocks.<br>Clear lines. Chase your best.</p><button id="startBtn" class="primary">START GAME <span>▶</span></button></div>
+        </div>
+      </div>
+      <aside class="side-panel">
+        <div class="mini-card"><span class="panel-title">NEXT BLOCK</span><canvas id="next" width="120" height="120"></canvas></div>
+        <div class="mini-card"><span class="panel-title">HOW TO PLAY</span><p class="hint">Fill a horizontal row to clear it. Don't let the stack reach the top.</p></div>
+        <button id="pauseBtn" class="side-action" disabled>Ⅱ <span>PAUSE</span></button>
+        <button id="restartBtn" class="side-action">↻ <span>RESTART</span></button>
+      </aside>
+    </section>
+
+    <section class="controls" aria-label="Game controls">
+      <div class="control-row">
+        <button class="ctrl" data-action="left" aria-label="Move left">◀</button>
+        <button class="ctrl rotate" data-action="rotate" aria-label="Rotate">↻</button>
+        <button class="ctrl" data-action="right" aria-label="Move right">▶</button>
+        <button class="ctrl drop" data-action="drop" aria-label="Hard drop">⇊</button>
+      </div>
+      <div class="control-caption"><span>MOVE</span><span>ROTATE</span><span>MOVE</span><span>HARD DROP</span></div>
+      <button class="soft-drop" data-action="down">▼  SOFT DROP</button>
+    </section>
+    <footer>NEON BLOCKS <span>•</span> BUILT FOR THE ARCADE IN YOU</footer>
+  </main>
+  <script src="game.js"></script>
+  <script>if ("serviceWorker" in navigator) window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));</script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "Neon Blocks — Classic Tetris",
+  "short_name": "Neon Blocks",
+  "description": "A neon-styled classic falling-block puzzle game.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070914",
+  "theme_color": "#070914",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
