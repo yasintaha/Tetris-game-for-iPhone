@@ -31,3 +31,25 @@ button:active{transform:scale(.96);filter:brightness(1.25)}button:disabled{opaci
 footer{text-align:center;color:#65708f;font:600 8px Orbitron;letter-spacing:1.5px;margin-top:15px}footer span{color:var(--cyan);padding:0 5px}
 @media(min-width:520px){.app{padding-top:24px}.game-layout{grid-template-columns:minmax(0,1fr) 135px}.side-panel{gap:12px}.stat{padding:11px}.controls{margin-top:17px}.ctrl{height:58px}}
 @media(max-height:720px){.app{padding-top:calc(env(safe-area-inset-top) + 6px)}.topbar{margin-bottom:9px}.stats{margin-bottom:8px}.controls{margin-top:8px}.ctrl{height:45px}footer{margin-top:8px}}
+.secondary-controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 9px;
+}
+
+.secondary-controls button {
+  height: 45px;
+  width: 100%;
+}
+
+.secondary-controls .rotate {
+  color: #ff3dbd;
+  border-color: #ff3dbd;
+  font-size: 12px;
+  font-family: Orbitron, sans-serif;
+}
+
+.secondary-controls .soft-drop {
+  color: #27e8ff;
+}

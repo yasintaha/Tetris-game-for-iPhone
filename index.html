@@ -43,13 +43,17 @@
 
     <section class="controls" aria-label="Game controls">
       <div class="control-row">
-        <button class="ctrl" data-action="left" aria-label="Move left">◀</button>
-        <button class="ctrl rotate" data-action="rotate" aria-label="Rotate">↻</button>
-        <button class="ctrl" data-action="right" aria-label="Move right">▶</button>
-        <button class="ctrl drop" data-action="drop" aria-label="Hard drop">⇊</button>
+        <button class="ctrl" data-action="left">◀</button>
+        <button class="ctrl" data-action="right">▶</button>
+        <button class="ctrl drop" data-action="drop">⇊</button>
       </div>
-      <div class="control-caption"><span>MOVE</span><span>ROTATE</span><span>MOVE</span><span>HARD DROP</span></div>
-      <button class="soft-drop" data-action="down">▼  SOFT DROP</button>
+
+      <div class="control-row secondary-controls">
+        <button class="soft-drop" data-action="down">
+          ▼ SOFT DROP
+        </button>
+        <button class="ctrl rotate" data-action="rotate">↻ ROTATE</button>
+      </div>
     </section>
     <footer>NEON BLOCKS <span>•</span> BUILT FOR THE ARCADE IN YOU</footer>
   </main>
